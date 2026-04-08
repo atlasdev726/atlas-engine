@@ -1,0 +1,12 @@
+{
+  "name": "atlas-engine",
+  "version": "0.9.4",
+  "description": "Custom engine for ATLAS",
+  "main": "src/index.js",
+  "private": true,
+  "author": "Kerem Aydın <kerem@atlasdev.app>",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev.js"
+  }
+}
