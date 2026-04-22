@@ -31,3 +31,5 @@ function pickFeatures(rng, elevation) {
   if (r < 0.3) return ['radio_station'];
   return [];
 }
+
+// TODO: investigate seed-independent recurrence at (414, 827)
